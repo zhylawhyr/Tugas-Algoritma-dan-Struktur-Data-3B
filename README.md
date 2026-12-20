@@ -158,28 +158,28 @@ Cari 99        : index -1 (tidak ada), compare: 3
 
 **↔️ Double Linked List** (`MainDouble`):
 
-![DoubleLinkedList](Screenshoots/2.DoubleLinkedList.png)
+![DoubleLinkedList](Screenshoots/2.%20DoubleLinkedList.png)
 
 **🔁 Circular Linked List** (`MainCircular`):
 
-![CircularLinkedList](Screenshoots/3.CircularLinkedList.png)
+![CircularLinkedList](Screenshoots/3.%20CircularLinkedList.png)
 
 **🥞 Stack** (`MainStack`):
 
-![Stack](Screenshoots/4.Stack.png)
+![Stack](Screenshoots/4.%20Stack.png)
 
 **🚶 Queue** (`MainQueue`):
 
-![Queue](Screenshoots/5.Queue.png)
+![Queue](Screenshoots/5.%20Queue.png)
 
 **🔍 Searching** (`MainSearching`):
 
-![Searching](Screenshoots/6.Searching.png)
+![Searching](Screenshoots/6.%20Searching.png)
 
 **🔃 Sorting** (`MainSorting`):
 
-![Sorting](Screenshoots/7.Sorting.png)
+![Sorting](Screenshoots/7.%20Sorting.png)
 
 **🌳 Binary Search Tree** (`MainTree`):
 
-![Binary Search Tree](Screenshoots/8.Tree.png)
+![Binary Search Tree](Screenshoots/8.%20Tree.png)
