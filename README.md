@@ -152,17 +152,17 @@ Cari 99        : index -1 (tidak ada), compare: 3
 
 ## 📷 Screenshot
 
-**🔗 Singly Linked List** (`Main`):
+**🔗 Basic Linked List** (`Main`):
 
-![Singly Linked List](Screenshoots/1.BasLinkedList.png)
+![basLinkedList](Screenshoots/1.BasLinkedList.png)
 
-**↔️ Doubly Linked List** (`MainDouble`):
+**↔️ Double Linked List** (`MainDouble`):
 
-![Doubly Linked List](Screenshoots/2.DoubleLinkedList.png)
+![DoubleLinkedList](Screenshoots/2.DoubleLinkedList.png)
 
 **🔁 Circular Linked List** (`MainCircular`):
 
-![Circular Linked List](Screenshoots/3.CircularLinkedList.png)
+![CircularLinkedList](Screenshoots/3.CircularLinkedList.png)
 
 **🥞 Stack** (`MainStack`):
 
