@@ -154,7 +154,7 @@ Cari 99        : index -1 (tidak ada), compare: 3
 
 **🔗 Basic Linked List** (`Main`):
 
-![basLinkedList](Screenshoots/1.BasLinkedList.png)
+![BasicLinkedList](Screenshoots/1.%20BasLinkedList.png)
 
 **↔️ Double Linked List** (`MainDouble`):
 
